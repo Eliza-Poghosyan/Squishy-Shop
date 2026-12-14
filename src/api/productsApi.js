@@ -5,7 +5,7 @@ function fetchProducts(){
     return new Promise((resolve) => {
         setTimeout(() => {
             resolve(products)
-        }, 1000)
+        }, 200)
     })
 }
 export default fetchProducts;

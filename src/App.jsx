@@ -1,41 +1,41 @@
-import './App.css';
-import { Routes, Route } from 'react-router-dom'
-import Home from './pages/Home'
-import About from './pages/About'
+import { Routes, Route } from 'react-router';
+import Home from './pages/Home';
+import About from './pages/About';
 import Products from './pages/Products'
+import Contact from './pages/Contact';
 import Header from './components/Header';
-import Hero from './components/Hero';
 import Footer from './components/Footer';
-import ProductList from './components/ProductList';
-import { useState, useEffect } from 'react';
-import ContactForm from './components/ContactForm';
+import DashboardLayout from './components/DashboardLayout';
+import Dashboard from './pages/Dashboard';
+import Profile from './pages/Profile';
+import Settings from './pages/Settings';
+import ProductDetails from './pages/ProductDetails';
+import Cart from './pages/Cart';
 
+function App() {
 
-function App(){
+  return (
+    <div className="bg-amber-50">
+      <Header cart={Cart.length} />
 
-    const [cart,setCart] = useState([]);
-    console.log(cart);
+      <Routes>
+        <Route path="/" element={<Home />}/>
+        <Route path="/about" element={<About />}/>
 
-    useEffect(() => {
-      console.log(111)
-      },[])
+        <Route path="/dashboard" element={<DashboardLayout />}>
+          <Route index element={<Dashboard />} />
+          <Route path="profile" element={<Profile />} />
+          <Route path="settings" element={<Settings />} />
+        </Route>
+        <Route path="/products" element={<Products />} />
+        <Route path="/products/:productId" element={<ProductDetails/>} />
+        <Route path="/cart" element={<Cart/>}/>
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
 
-      function addToCart(product){
-        setCart(prev => [...prev, product])
-      }
-
-      return(
-        <div className='bg-amber-50'>
-          <Header cart={cart.length}/>
-          <Routes>
-            <Route path="/" element={<Home onAddToCart={addToCart} />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/products" element={<Products onAddToCart={addToCart} />} />
-          </Routes>
-          <ContactForm/>
-          <Footer/>
-        </div>
-      )
-    }
+      <Footer />
+    </div>
+  );
+}
 
 export default App;

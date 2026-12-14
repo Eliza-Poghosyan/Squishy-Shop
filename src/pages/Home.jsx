@@ -1,12 +1,13 @@
 import Hero from '../components/Hero'
 import ProductList from '../components/ProductList'
+import { ListNew } from '../components/ProductList'
 
-function Home({ onAddToCart }) {
+function Home({ addToCart }) {
   return (
     <>
       <Hero />
-      <ProductList onAddToCart={onAddToCart} />
+      <ListNew />
     </>
-  )
+  );
 }
 export default Home;
