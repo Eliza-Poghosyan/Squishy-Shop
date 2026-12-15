@@ -34,11 +34,11 @@ function ProductList({ tag, title, subtitle }) {
 
   return (
     <section>
-      <div className="pl-25 pr-25">
-        <h2 className="text-4xl md:text-2xl font-extrabold">{title}</h2>
+      <div className="px-4 md:px-25">
+        <h2 className="text-2xl font-extrabold sm:text-3xl md:text-2xl">{title}</h2>
         <p className="text-xl md:text-2xl font-bold">{subtitle}</p>
       </div>
-      <div className="grid grid-cols-5 gap-2 pb-8 pt-8 my-5 mx-25">
+      <div className="my-5 grid grid-cols-1 gap-4 px-4 pb-8 pt-8 sm:grid-cols-2 md:mx-25 md:grid-cols-3 md:gap-3 md:px-0 lg:grid-cols-5 lg:gap-2">
         {visible.map((item) => (
           <ProductCard 
           key={item.id}

@@ -2,12 +2,12 @@ import { Link } from 'react-router-dom'
 function Hero() {
 
   return (
-    <section className="bg-teal-800/20 text-cyan-950 py-18 my-12 rounded-3xl mx-25">
-      <div className="px-24 py-2">
-        <h1 className="text-4xl md:text-6xl font-extrabold">
+    <section className="bg-teal-800/20 text-cyan-950 py-12 md:py-18 my-8 md:my-12 rounded-3xl mx-4 md:mx-25">
+      <div className="px-4 md:px-24 py-2">
+        <h1 className="text-3xl font-extrabold sm:text-4xl lg:text-6xl">
           Squish Your First
         </h1>
-        <h2 className="text-4xl md:text-8xl font-extrabold">
+        <h2 className="text-4xl font-extrabold sm:text-6xl lg:text-8xl">
           Squishy!
         </h2>
         <p className="mt-4 text-lg md:text-xl">

@@ -2,52 +2,59 @@ import { Link } from "react-router";
 
 function About() {
   return (
-    <section className="mx-25 py-12">
-      <div className="relative h-150">
+    <section className="mx-4 py-8 md:mx-25 md:py-12">
+      <div className="relative h-[34rem] md:h-175">
 
-        {/* small text + button, top left */}
-        <div className="absolute top-0 left-0 max-w-sm">
-          <p className="text-lg font-semibold text-teal-950">
+        {/* text + button, top left */}
+        <div className="absolute top-0 left-0 max-w-sm pr-2 lg:left-10 lg:max-w-2xl lg:pr-0">
+          <p className="text-lg font-semibold text-teal-950 md:text-xl">
             Our team is passionate about squishies and imagination, and we
             bring the passion to it. We love experimenting with glitter,
             colors and new shapes every month.
           </p>
 
+          <p className="mt-4 text-lg font-semibold text-teal-950 md:text-xl">
+            Every squishy is tested by us for softness and sparkle before it
+            reaches you. From ice cubes to cute bears, we want each one to
+            make you smile the moment you squeeze it.
+          </p>
+
           <Link
             to="/products"
-            className="inline-flex items-center gap-3 mt-6 bg-rose-400 hover:bg-emerald-200 text-amber-50 hover:text-teal-950 rounded-full pl-5 pr-2 py-2 font-bold transition-colors duration-300"
-          >
+            className="inline-flex items-center gap-3 mt-6 bg-rose-400/90 hover:bg-rose-400/70 text-cyan-950 font-bold rounded-full pl-6 pr-2 py-2 text-lg hover:scale-105 active:scale-95 transition-transform md:mt-10 md:py-3 md:text-xl">
             Shop squishies
-            <span className="bg-amber-50 text-rose-400 rounded-full w-8 h-8 flex items-center justify-center">
+            <span className="bg-amber-50 text-rose-400 rounded-full w-8 h-8 flex items-center justify-center md:w-10 md:h-10">
               →
             </span>
           </Link>
         </div>
-
-        {/* small image, top right */}
         <img
           src="/images/about/bluecake.png"
           alt="Blue squishy"
-          className="hidden md:block absolute top-0 right-40 w-32 h-32s"
+          className="absolute top-0 right-84 hidden h-48 w-40 object-contain xl:block"
         />
-
-        {/* big image, right */}
+        <img
+          src="/images/about/apple.png"
+          alt="Apple squishy"
+          className="absolute top-66 right-96 hidden h-64 w-64 object-contain xl:block"
+        />
         <img
           src="/images/about/bluebear.png"
-          alt="Pink squishy"
-          className="hidden md:block absolute top-24 right-0 w-72 h-80 "
+          alt="Blue bear squishy"
+          className="absolute -top-18 -right-22 hidden h-175 w-130 max-w-none object-contain xl:block"
         />
-
-        {/* big heading, bottom left */}
-        <h1 className="absolute bottom-0 left-0 z-10 text-7xl md:text-[10rem] font-black leading-none text-rose-400">
+        <h1 className="absolute bottom-0 left-0 z-10 text-5xl font-black leading-none text-rose-400 xl:text-[10rem]">
           ABOUT US
         </h1>
-
-        {/* small image overlapping the end of the heading */}
         <img
           src="/images/about/pony.png"
-          alt="Green squishy"
-          className="hidden md:block absolute bottom-0 right-72 z-20 w-36 h-36"
+          alt="Pony squishy"
+          className="absolute bottom-0 right-70 z-20 hidden h-60 w-60 object-contain xl:block"
+        />
+        <img
+          src="/images/about/stars.png"
+          alt="Stars squishy"
+          className="absolute -bottom-4 -right-16 z-20 hidden h-52 w-52 object-contain xl:block"
         />
       </div>
     </section>

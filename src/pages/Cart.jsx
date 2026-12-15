@@ -8,7 +8,7 @@ function Cart() {
 
     if (cartCount === 0) {
     return (
-      <section className="mx-25 py-12">
+      <section className="mx-4 py-12 md:mx-25">
         <h1 className="text-3xl font-bold">
           Your Cart is Empty
         </h1>
@@ -25,7 +25,7 @@ function Cart() {
   }
   return (
     <div className="flex flex-col justify-between min-h-screen text-white py-10">
-      <div className="grid grid-cols-5 gap-2 pb-8 pt-8 my-5 mx-25">
+      <div className="my-5 grid grid-cols-1 gap-4 px-4 pb-8 pt-8 sm:grid-cols-2 md:mx-25 md:grid-cols-3 md:gap-3 md:px-0 lg:grid-cols-5 lg:gap-2">
         {cart.map((item, index) => (
           <ProductCard
             key={`${item.id}-${index}`}
@@ -33,11 +33,11 @@ function Cart() {
           />
         ))}
       </div>
-      <div className="mt-10 flex items-end px-10 justify-between border-teal-950 border-t pt-6">
-        <span className="pl-25 text-xl text-teal-950 font-semibold">
+      <div className="mt-10 flex items-end justify-between border-teal-950 border-t px-4 pt-6 md:px-10">
+        <span className="text-xl text-teal-950 font-semibold md:pl-25">
           Total:
         </span>
-        <span className="pr-25 text-2xl text-teal-950 font-bold">
+        <span className="text-2xl text-teal-950 font-bold md:pr-25">
           ${totalPrice}
         </span>
       </div>

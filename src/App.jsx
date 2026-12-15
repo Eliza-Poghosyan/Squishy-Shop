@@ -15,7 +15,7 @@ import Cart from './pages/Cart';
 function App() {
 
   return (
-    <div className="bg-amber-50">
+    <div className="bg-amber-50 flex min-h-screen flex-col">
       <Header cart={Cart.length} />
 
       <Routes>

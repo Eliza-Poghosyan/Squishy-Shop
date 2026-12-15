@@ -35,8 +35,8 @@ function handleSubmit(){
 return (
     <form onSubmit={handleSubmit} className="flex flex-col items-center justify-center">
         <h2 className="text-2xl font-bold mt-5">Contact Us</h2>
-        <div className="flex flex-row items-start justify-center gap-8 w-full max-w-4xl">
-             <div className="flex flex-col gap-4 w-1/2 mt-5">
+        <div className="flex w-full max-w-4xl flex-col items-start justify-center gap-4 px-4 sm:flex-row sm:gap-8">
+             <div className="mt-5 flex w-full min-w-0 flex-col gap-4 sm:w-auto sm:flex-1">
                 <input
                     className="border rounded-2xl h-10 px-3 w-full"
                     name="fullName"
@@ -87,7 +87,7 @@ return (
                         Submit
                 </button>
             </div>
-            <div className="w-1/2 mt-5">
+            <div className="mt-0 w-full min-w-0 sm:mt-5 sm:w-auto sm:flex-1">
                 <textarea
                     name="message"
                     className="border rounded-2xl p-3 w-full h-64 resize-y"
