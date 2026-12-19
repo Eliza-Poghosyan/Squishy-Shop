@@ -37,7 +37,7 @@ function Header() {
         </div>
         <nav
           id="primary-navigation"
-          className={`${menuOpen ? "flex" : "hidden"} order-last w-full flex-col gap-1 border-t border-teal-800 pt-2 text-sm font-medium lg:order-none lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-12 lg:border-0 lg:pt-0 lg:text-base`}
+          className={`${menuOpen ? "flex" : "hidden"} order-last w-full flex-col gap-1 border-t border-teal-800 pt-2 text-sm font-medium lg:order-0 lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-12 lg:border-0 lg:pt-0 lg:text-base`}
           onClick={() => setMenuOpen(false)}
         >
           <NavLink to="/" end className={mobileLinkClass}>Home</NavLink>

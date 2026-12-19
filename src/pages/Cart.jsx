@@ -33,7 +33,7 @@ function Cart() {
           />
         ))}
       </div>
-      <div className="mt-10 flex items-end justify-between border-teal-950 border-t px-4 pt-6 md:px-10">
+      <div className="sticky bottom-0 z-40 mt-4 flex items-end justify-between backdrop-blur-md border-teal-950 border-t px-4 pt-6 md:px-10">
         <span className="text-xl text-teal-950 font-semibold md:pl-25">
           Total:
         </span>
