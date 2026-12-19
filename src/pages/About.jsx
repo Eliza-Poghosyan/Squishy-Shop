@@ -3,10 +3,10 @@ import { Link } from "react-router";
 function About() {
   return (
     <section className="mx-4 py-8 md:mx-25 md:py-12">
-      <div className="relative h-[34rem] md:h-175">
+      <div className="relative flex min-h-[34rem] flex-col gap-6 md:min-h-175 xl:block xl:h-175">
 
         {/* text + button, top left */}
-        <div className="absolute top-0 left-0 max-w-sm pr-2 lg:left-10 lg:max-w-2xl lg:pr-0">
+        <div className="relative max-w-none xl:absolute xl:top-0 xl:left-10 xl:max-w-2xl xl:pr-0">
           <p className="text-lg font-semibold text-teal-950 md:text-xl">
             Our team is passionate about squishies and imagination, and we
             bring the passion to it. We love experimenting with glitter,
@@ -28,6 +28,23 @@ function About() {
             </span>
           </Link>
         </div>
+        <div className="flex w-full items-center justify-center gap-2 sm:gap-4 xl:hidden">
+          <img
+            src="/images/about/pinkbear.png"
+            alt="Pink bear squishy"
+            className="h-24 w-1/3 object-contain sm:h-36"
+          />
+          <img
+            src="/images/about/pinkcherry.png"
+            alt="Pink cherry squishy"
+            className="h-24 w-1/3 object-contain sm:h-36"
+          />
+          <img
+            src="/images/about/pinkapple.png"
+            alt="Pink apple squishy"
+            className="h-24 w-1/3 object-contain sm:h-36"
+          />
+        </div>
         <img
           src="/images/about/bluecake.png"
           alt="Blue squishy"
@@ -43,7 +60,7 @@ function About() {
           alt="Blue bear squishy"
           className="absolute -top-18 -right-22 hidden h-175 w-130 max-w-none object-contain xl:block"
         />
-        <h1 className="absolute bottom-0 left-0 z-10 text-5xl font-black leading-none text-rose-400 xl:text-[10rem]">
+        <h1 className="relative z-10 text-5xl font-black leading-none text-rose-400 xl:absolute xl:bottom-0 xl:left-0 xl:text-[10rem]">
           ABOUT US
         </h1>
         <img
